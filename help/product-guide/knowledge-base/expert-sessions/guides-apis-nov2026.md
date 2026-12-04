@@ -3,7 +3,7 @@ title: AEM GUIDES - API
 description: コンテンツ supply chainをAEM Guides REST APIおよびJava SDKと連携させて、コンテンツの取り込み、翻訳、公開およびアセットの後処理を自動化する方法を説明します
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-source-git-commit: 53b06c0648bb8196d8c58605780006868f7d403f
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 1%
@@ -42,10 +42,10 @@ AEM Guides APIが、コンテンツライフサイクルの各段階の自動化
 ## 関連リソース
 
 - **[セッション デモで使用されているPostman コレクション](./assets/aem-guides-api-demo-postman.zip)**&#x200B;をダウンロードします。 コンテンツの取り込み、翻訳、公開、アセットの後処理について説明します。サンプルのDITA コンテンツ、Postman環境、設定手順を備えたREADMEも含まれます。
-- **AEM Guides API ドキュメント** - [Experience League](https://experienceleague.adobe.com/ja/docs/experience-manager-guides/using/api-reference/introduction)
-- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview)および[Javadoc リファレンス &#x200B;](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)の&#x200B;**Java SDK for AEM Guides（オンプレミス）** - `com.adobe.aem:aem-guides-sdk-api`
-- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview)および[Javadoc リファレンス &#x200B;](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)の&#x200B;**AEM Guides as a Cloud Service用Java SDK** - `com.adobe.aem:aem-dox-sdk-api`
-- **コミュニティフォーラム** - Experience Leagueでのセッション固有のコミュニティインタラクションについては、[AEM Guides フォーラム &#x200B;](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions?profile.language=ja)をご覧ください。
+- **AEM Guides API ドキュメント** - [Experience League](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)
+- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview)および[Javadoc リファレンス ](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)の&#x200B;**Java SDK for AEM Guides（オンプレミス）** - `com.adobe.aem:aem-guides-sdk-api`
+- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview)および[Javadoc リファレンス ](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)の&#x200B;**AEM Guides as a Cloud Service用Java SDK** - `com.adobe.aem:aem-dox-sdk-api`
+- **コミュニティフォーラム** - Experience Leagueでのセッション固有のコミュニティインタラクションについては、[AEM Guides フォーラム ](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions)をご覧ください。
 
 ## さらに詳しく
 
