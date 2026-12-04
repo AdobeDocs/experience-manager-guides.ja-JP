@@ -44,9 +44,9 @@ AEM Guides APIが、コンテンツライフサイクルの各段階の自動化
 
 - **[セッション デモで使用されているPostman コレクション](./assets/aem-guides-api-demo-postman.zip)**&#x200B;をダウンロードします。 コンテンツの取り込み、翻訳、公開、アセットの後処理について説明します。サンプルのDITA コンテンツ、Postman環境、設定手順を備えたREADMEも含まれます。
 - **AEM Guides API ドキュメント** - [Experience League](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)
-- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview)および[Javadoc リファレンス ](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)の&#x200B;**Java SDK for AEM Guides（オンプレミス）** - `com.adobe.aem:aem-guides-sdk-api`
-- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview)および[Javadoc リファレンス ](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)の&#x200B;**AEM Guides as a Cloud Service用Java SDK** - `com.adobe.aem:aem-dox-sdk-api`
-- **コミュニティフォーラム** - Experience Leagueでのセッション固有のコミュニティインタラクションについては、[AEM Guides フォーラム ](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions)をご覧ください。
+- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview)および[Javadoc リファレンス &#x200B;](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)の&#x200B;**Java SDK for AEM Guides（オンプレミス）** - `com.adobe.aem:aem-guides-sdk-api`
+- [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview)および[Javadoc リファレンス &#x200B;](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)の&#x200B;**AEM Guides as a Cloud Service用Java SDK** - `com.adobe.aem:aem-dox-sdk-api`
+- **コミュニティフォーラム** - Experience Leagueでのセッション固有のコミュニティインタラクションについては、[AEM Guides フォーラム &#x200B;](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions)をご覧ください。
 
 ## さらに詳しく
 
