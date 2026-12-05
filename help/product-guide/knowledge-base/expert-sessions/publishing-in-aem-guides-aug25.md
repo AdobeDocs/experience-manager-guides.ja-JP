@@ -72,7 +72,7 @@ ht-degree: 1%
 
 - [新しいAEM Sites テンプレートのインストール](https://experienceleague.adobe.com/ja/docs/experience-manager-guides/using/knowledge-base/kb-articles/publishing/aem-site-templates/download-install-aem-sites-templates-cs-kb)
 
-- [単一トピックの公開](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/user-guide/map-management-publishing/output-gen/generate-output/single-topic-publishing/publish-content-fragment.html)
+- [単一トピックの公開](https://experienceleague.adobe.com/ja/docs/experience-manager-guides/using/user-guide/map-management-publishing/output-gen/generate-output/single-topic-publishing/publish-content-fragment.html)
 
 
 
