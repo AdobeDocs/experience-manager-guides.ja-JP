@@ -19,7 +19,7 @@ AEM Guides APIが、コンテンツライフサイクルの各段階の自動化
 
 ## セッション録画
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509173?captions=jpn)
 
 ## ハイライト
 
