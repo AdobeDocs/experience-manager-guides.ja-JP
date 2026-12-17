@@ -14,16 +14,16 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 1%
 ---
 # 5.2.0 サービスパック 3 リリース（2026年11月）で修正された問題
 
 この記事では、Adobe Experience Manager Guidesの5.2.0 Service Pack 3 リリースの様々な領域で修正されたバグについて説明します。
 
-5.2.0 Service Pack 3 リリース [&#128279;](upgrade-instructions-5-2-0-sp3.md)の アップグレード手順について説明します。
+5.2.0 Service Pack 3 リリース ](upgrade-instructions-5-2-0-sp3.md)の[ アップグレード手順について説明します。
 
 ## エディター2.0
 
@@ -69,6 +69,11 @@ ht-degree: 1%
 - Move API、Rename API、Assets UIでは、GUID ベースのファイル名を持つDITA アセットの名前を、人間が読み取れるファイル名に変更することはできません。 Assetsのファイル名は人間が読み取れるファイル名に変更できるようになりましたが、GUID ベースのファイル名を別のGUID ベースのファイル名に変更することは引き続き許可されていません。 （GUIDES-43006、GUIDES-59684）
 - 非UUID設定からUUID設定に移行された画像などの非DITA アセットが元に戻されたり、別のバージョンに分岐されたりすると、そのUUIDは変更されます。 アセットへの既存の参照が解決されなくなり、画像を参照するトピックで画像が壊れて表示されます。 （GUIDES-58414）
 - Experience Manager Guides サービスパックをインストールすると、ACS Commonsなどの以前にインストールされた外部ツールがAEM **ツール** セクションから削除されます。 （GUIDES-60365）
+
+## Oxygen コネクタ
+
+- UUID AEM Guides コネクタを使用してOxygen XML Authorで大規模なDITA マップを開くと、Oxygenが応答しなくなり、マップのチェックアウトに予想以上の時間がかかります。 （GUIDES-13646）
+- Oxygen XML AuthorでUUID AEM Guides コネクタを介して開いたファイルをオーサリングする場合、属性選択にはグローバルフォルダープロファイルの属性値のみが表示されます。 ファイルのフォルダーに適用されるフォルダーレベルのプロファイルで定義された値は表示されません。 （GUIDES-62204）
 
 ## 既知の問題
 

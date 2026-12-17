@@ -14,16 +14,16 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 429d2abf0aad8722ac30c08c9c9d134be0759ff4
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '1181'
+source-wordcount: '1257'
 ht-degree: 0%
 ---
 # 5.2.0 サービスパック 1 リリース（2026年9月）で修正された問題
 
 この記事では、Adobe Experience Manager Guidesの5.2.0 Service Pack 1 リリースの様々な領域で修正されたバグについて説明します。
 
-5.2.0 サービスパック 1 リリース [&#128279;](upgrade-instructions-5-2-0-sp1.md)の アップグレード手順について説明します。
+5.2.0 サービスパック 1 リリース ](upgrade-instructions-5-2-0-sp1.md)の[ アップグレード手順について説明します。
 
 ## オーサリング
 
@@ -70,6 +70,11 @@ ht-degree: 0%
 - トピックまたはマップ内のDAM コンテンツへの参照に`scope="external"`を使用すると、アセットの相対パスがGUIDで置き換えられます。 （GUIDES-35605）
 - UUID移行前に作成されたコンテンツについて、**ファイル階層を保持**&#x200B;および&#x200B;**実際のファイル名を使用** オプションを選択してマップをダウンロードすると、元の相対ファイルパスを保持する代わりに、`topicref`、`xref`、および`conref`要素の`href`値が`scope="external"`でGUID ベースのファイル名に誤って変換されます。 その結果、外部参照が壊れます。 （GUIDES-46526）
 - Assets UIを介してアセットをアップロードする場合、アップロードステータスは表示されません。 （GUIDES-7207）
+
+## Oxygen コネクタ
+
+- UUID AEM Guides コネクタを使用してOxygen XML Authorで大規模なDITA マップを開くと、Oxygenが応答しなくなり、マップのチェックアウトに予想以上の時間がかかります。 （GUIDES-13646）
+- Oxygen XML AuthorでUUID AEM Guides コネクタを介して開いたファイルをオーサリングする場合、属性選択にはグローバルフォルダープロファイルの属性値のみが表示されます。 ファイルのフォルダーに適用されるフォルダーレベルのプロファイルで定義された値は表示されません。 （GUIDES-62204）
 
 ## 既知の問題
 
