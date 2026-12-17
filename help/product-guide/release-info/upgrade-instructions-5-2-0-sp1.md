@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 7b1cfa6d7136e6a0802eaaab243218ff25b43fdc
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '927'
-ht-degree: 3%
+source-wordcount: '940'
+ht-degree: 4%
 ---
 # 5.2.0 サービスパック 1 リリース（2026年9月）のアップグレード手順
 
@@ -55,6 +55,7 @@ ht-degree: 3%
 
 | リリース | Oxygen コネクタウィンドウ | Oxygen Connector Mac | Oxygen ウィンドウで編集 | Oxygen Macで編集 |
 | --- | --- | --- |--- |--- |
+| 5.2.0 サービスパック 1 （UUID） | 3.9-uuid.2 | 3.9-uuid.2 | 2.3 | 2.3 |
 | 5.2.0 サービスパック 1 （UUID） | 3.8-uuid.1 | 3.8-uuid.1 | 2.3 | 2.3 |
 
 ### ナレッジベースのテンプレートバージョン
